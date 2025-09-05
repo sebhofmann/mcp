@@ -1,0 +1,22 @@
+{
+  "name": "mcp",
+  "version": "0.0.1",
+  "description": "a demo for a mcp server",
+  "license": "GPL-3.0-or-later",
+  "author": "Sebastian Hofmann",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "start": "node dist/main.js"
+  },
+  "dependencies": {
+    "fastmcp": "^3.15.2",
+    "pdfreader": "^3.0.7",
+    "typescript": "^5.9.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.1"
+  }
+}

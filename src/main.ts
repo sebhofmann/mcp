@@ -8,8 +8,7 @@ The Server can search and retrieve documents from various repositories.
 Usually you will first look up available repositories with list_repositories, 
 then search for documents with search_documents.
 You can then retrieve metadata with get_document_metadata which will give you more information about the document.
-You can retrieve the associated PDFs with get_pdfs_of_document.
-Finally you can extract the text content of a PDF with get_pdf_content.
+You can extract the text content of a PDF with get_pdf_content.
 `;
 
 const server = new FastMCP({
